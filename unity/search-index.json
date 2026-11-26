@@ -1,0 +1,77 @@
+[
+  {
+    "t": "Обзор",
+    "u": "index.html",
+    "x": "Это учебное руководство по игровому движку Unity 6 : установка, интерфейс редактора, сцены, скрипты на C#, физика 2D и 3D. Актуальную версию и официальную документацию ищите на docs.unity3d.com . Начните с установки , затем изучите редактор . Неофициальный учебный материал. Unity является торговой маркой Unity Technologies."
+  },
+  {
+    "t": "Установка",
+    "u": "getting-started/index.html",
+    "x": "Unity устанавливается через программу Unity Hub. Скачайте Unity Hub с сайта unity.com и войдите в аккаунт Unity. Во вкладке Installs нажмите Install Editor и выберите Unity 6 (лучше версию LTS). Отметьте нужные платформы сборки, например WebGL или Windows. Во вкладке Projects нажмите New project и выберите шаблон Universal 3D или Universal 2D. Системные требования смотрите в официальной документации : они зависят от версии."
+  },
+  {
+    "t": "Интерфейс редактора",
+    "u": "getting-started/editor.html",
+    "x": "Hierarchy Список объектов текущей сцены Scene Окно редактирования сцены Game Что видит игрок через камеру Inspector Компоненты и свойства выбранного объекта Project Файлы проекта (папка Assets) Console Сообщения, предупреждения и ошибки Кнопки Play, Pause и Step в верхней части редактора запускают игру прямо в окне Game."
+  },
+  {
+    "t": "Первая сцена",
+    "u": "getting-started/first-scene.html",
+    "x": "Сделаем вращающийся куб. Создайте проект из шаблона Universal 3D. В окне Hierarchy нажмите правой кнопкой и выберите 3D Object, затем Cube. В окне Project создайте скрипт: Create, Scripting, MonoBehaviour Script. Назовите его Spin . Перетащите скрипт на куб и вставьте код ниже. Нажмите Play. using UnityEngine; public class Spin : MonoBehaviour { public float speed = 90f; void Update() { transform.Rotate(0f, speed * Time.deltaTime, 0f); } } Имя класса должно совпадать с именем файла. Для сборки игры откройте File, Build Profiles (в старых версиях Build Settings). Похожий эффект можно потрогать в интерактивном предпросмотре ."
+  },
+  {
+    "t": "Руководства",
+    "u": "guides/index.html",
+    "x": "Сцены и объекты Скрипты Физика 2D и 3D"
+  },
+  {
+    "t": "Сцены и объекты",
+    "u": "guides/scenes.html",
+    "x": "Сцена хранит набор объектов GameObject . Сам по себе объект пустой: его поведение задают компоненты, а у каждого объекта всегда есть Transform (положение, поворот, масштаб). Готовый объект можно сохранить как префаб и создавать из него копии в игре. using UnityEngine; public class Spawner : MonoBehaviour { public GameObject enemyPrefab; void Start() { GameObject enemy = Instantiate(enemyPrefab, new Vector3(0f, 0f, 5f), Quaternion.identity); Destroy(enemy, 3f); } }"
+  },
+  {
+    "t": "Скрипты",
+    "u": "guides/scripting.html",
+    "x": "Скрипт — класс на C#, наследующий MonoBehaviour . Unity сама вызывает в нём специальные методы. Awake Один раз при создании объекта Start Перед первым кадром Update Каждый кадр FixedUpdate С фиксированным шагом, для физики LateUpdate После всех Update using UnityEngine; public class PlayerController : MonoBehaviour { [SerializeField] float speed = 5f; void Update() { float x = Input.GetAxis(\"Horizontal\"); transform.Translate(x * speed * Time.deltaTime, 0f, 0f); } } Пример использует классический ввод. В новых проектах Unity 6 по умолчанию подключён пакет Input System, поэтому в Project Settings, Player, Active Input Handling может потребоваться режим Both."
+  },
+  {
+    "t": "Физика 2D и 3D",
+    "u": "guides/physics.html",
+    "x": "Для 2D и 3D в Unity есть отдельные физические движки и отдельные компоненты. Смешивать их в одном объекте нельзя. Назначение 2D 3D Тело Rigidbody2D Rigidbody Коллайдер BoxCollider2D BoxCollider Событие столкновения OnCollisionEnter2D OnCollisionEnter Триггер OnTriggerEnter2D OnTriggerEnter void OnTriggerEnter(Collider other) { if (other.CompareTag(\"Coin\")) { Destroy(other.gameObject); } }"
+  },
+  {
+    "t": "Справочник API",
+    "u": "api/index.html",
+    "x": "Transform Input Полный справочник: Scripting API ."
+  },
+  {
+    "t": "API: Transform",
+    "u": "api/transform.html",
+    "x": "position Положение в мировых координатах localPosition Положение относительно родителя rotation Поворот (Quaternion) localScale Масштаб parent Родительский объект Translate() Сдвинуть объект Rotate() Повернуть объект LookAt() Повернуть объект лицом к цели"
+  },
+  {
+    "t": "API: Input",
+    "u": "api/input.html",
+    "x": "GetAxis(\"Horizontal\") Значение оси от -1 до 1 GetKeyDown(KeyCode.Space) Клавиша нажата в этом кадре GetMouseButton(0) Левая кнопка мыши удерживается Это классический Input Manager. Современная замена — пакет Input System с объектами InputAction ."
+  },
+  {
+    "t": "Видео-туториалы",
+    "u": "videos/index.html",
+    "x": "Урок 1. Установка Unity и создание первой сцены. Урок 2. Скрипты и управление объектом. Здесь временные ролики-заглушки, замените их записями экрана редактора."
+  },
+  {
+    "t": "Предпросмотр сцены",
+    "u": "preview/index.html",
+    "x": "Интерактивная демонстрация скрипта Spin : вращающийся куб на canvas. Меняйте скорость и цвет. Скорость Цвет Пауза Схема 2D сцены:"
+  },
+  {
+    "t": "Версии и поддержка",
+    "u": "changelog.html",
+    "x": "По данным unity.com на ноябрь 2026: Unity 6.3 LTS Поддержка до декабря 2027 Unity 6.0 LTS Поддержка до октября 2026 Update-релизы (например 6.2) Поддерживаются до выхода следующей версии LTS подходит для долгих проектов, Update-релизы для новых. Актуальные данные: unity.com ."
+  },
+  {
+    "t": "FAQ",
+    "u": "faq.html",
+    "x": "Какой язык нужен? C#. Unity бесплатна? Есть бесплатный тариф Personal, условия смотрите на unity.com. Можно ли делать 2D и 3D в одном проекте? Да, но физика у них раздельная. Чем отличаются LTS и Update? См. страницу версий ."
+  }
+]

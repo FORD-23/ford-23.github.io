@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API: Input — Unity 6</title>
+  <link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body data-root="../">
+  <aside>
+    <a class="logo" href="../index.html">Unity 6</a>
+    <input id="q" placeholder="Поиск" autocomplete="off">
+    <div id="res"></div>
+    <nav>
+      <h3>Общее</h3>
+      <a href="../index.html">Обзор</a>
+      <h3>Начало</h3>
+      <a href="../getting-started/index.html">Установка</a>
+      <a href="../getting-started/editor.html">Интерфейс редактора</a>
+      <a href="../getting-started/first-scene.html">Первая сцена</a>
+      <h3>Руководства</h3>
+      <a href="../guides/index.html">Руководства</a>
+      <a href="../guides/scenes.html">Сцены и объекты</a>
+      <a href="../guides/scripting.html">Скрипты</a>
+      <a href="../guides/physics.html">Физика 2D и 3D</a>
+      <h3>API</h3>
+      <a href="index.html">Справочник API</a>
+      <a href="transform.html">API: Transform</a>
+      <a href="input.html" class="on">API: Input</a>
+      <h3>Видео</h3>
+      <a href="../videos/index.html">Видео-туториалы</a>
+      <h3>Предпросмотр</h3>
+      <a href="../preview/index.html">Предпросмотр сцены</a>
+      <h3>Общее</h3>
+      <a href="../changelog.html">Версии и поддержка</a>
+      <a href="../faq.html">FAQ</a>
+    </nav>
+  </aside>
+  <main>
+    <h1>API: Input</h1>
+    <table>
+    <tr><td>GetAxis("Horizontal")</td><td>Значение оси от -1 до 1</td></tr>
+    <tr><td>GetKeyDown(KeyCode.Space)</td><td>Клавиша нажата в этом кадре</td></tr>
+    <tr><td>GetMouseButton(0)</td><td>Левая кнопка мыши удерживается</td></tr>
+    </table>
+    <p>Это классический Input Manager. Современная замена — пакет Input System с объектами <code>InputAction</code>.</p>
+  </main>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/copy-code.js"></script>
+</body>
+</html>

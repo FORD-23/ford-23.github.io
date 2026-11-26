@@ -1,0 +1,113 @@
+/* Цвета и общие настройки */
+:root {
+  --ink: #1c2430;
+  --bg: #fbfcfd;
+  --ac: #0b6e8a;
+  --code: #eaf0f4;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  display: flex;
+  margin: 0;
+  font: 16px/1.6 system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+/* Боковая панель */
+aside {
+  width: 250px;
+  min-height: 100vh;
+  padding: 20px;
+  border-right: 1px solid #d5dde3;
+  background: #f1f5f8;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--ac);
+  text-decoration: none;
+}
+
+#q {
+  width: 100%;
+  margin: 12px 0;
+  padding: 8px;
+  border: 1px solid #b9c5ce;
+  border-radius: 4px;
+}
+
+nav h3 {
+  margin: 16px 0 4px;
+  font-size: 0.9rem;
+  color: #5b6b78;
+}
+
+nav a,
+#res a {
+  display: block;
+  padding: 3px 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+nav a.on {
+  color: var(--ac);
+  font-weight: 700;
+}
+
+/* Основное содержимое */
+main {
+  flex: 1;
+  max-width: 760px;
+  padding: 32px 40px;
+}
+
+a { color: var(--ac); }
+img { max-width: 100%; }
+
+pre {
+  position: relative;
+  padding: 14px;
+  background: var(--code);
+  border-radius: 4px;
+  overflow-x: auto;
+}
+
+code {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.9em;
+}
+
+table { border-collapse: collapse; margin: 12px 0; }
+td { padding: 6px 12px; border: 1px solid #d5dde3; }
+
+pre button {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  padding: 2px 8px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--ac);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Мобильные экраны */
+@media (max-width: 700px) {
+  body { display: block; }
+  aside { width: auto; min-height: 0; }
+  main { padding: 20px; }
+}
+
+canvas {
+  max-width: 100%;
+  border: 1px solid #d5dde3;
+  background: #fff;
+}
+
+video { max-width: 100%; }

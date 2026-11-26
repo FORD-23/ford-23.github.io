@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Предпросмотр сцены — Unity 6</title>
+  <link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body data-root="../">
+  <aside>
+    <a class="logo" href="../index.html">Unity 6</a>
+    <input id="q" placeholder="Поиск" autocomplete="off">
+    <div id="res"></div>
+    <nav>
+      <h3>Общее</h3>
+      <a href="../index.html">Обзор</a>
+      <h3>Начало</h3>
+      <a href="../getting-started/index.html">Установка</a>
+      <a href="../getting-started/editor.html">Интерфейс редактора</a>
+      <a href="../getting-started/first-scene.html">Первая сцена</a>
+      <h3>Руководства</h3>
+      <a href="../guides/index.html">Руководства</a>
+      <a href="../guides/scenes.html">Сцены и объекты</a>
+      <a href="../guides/scripting.html">Скрипты</a>
+      <a href="../guides/physics.html">Физика 2D и 3D</a>
+      <h3>API</h3>
+      <a href="../api/index.html">Справочник API</a>
+      <a href="../api/transform.html">API: Transform</a>
+      <a href="../api/input.html">API: Input</a>
+      <h3>Видео</h3>
+      <a href="../videos/index.html">Видео-туториалы</a>
+      <h3>Предпросмотр</h3>
+      <a href="index.html" class="on">Предпросмотр сцены</a>
+      <h3>Общее</h3>
+      <a href="../changelog.html">Версии и поддержка</a>
+      <a href="../faq.html">FAQ</a>
+    </nav>
+  </aside>
+  <main>
+    <h1>Предпросмотр сцены</h1>
+    <p>Интерактивная демонстрация скрипта <code>Spin</code>: вращающийся куб на canvas. Меняйте скорость и цвет.</p>
+    <p><canvas id="view" width="480" height="300"></canvas></p>
+    <p><label>Скорость <input type="range" id="speed" min="0" max="4" step="0.1" value="1"></label> <label>Цвет <input type="color" id="color" value="#0b6e8a"></label> <button id="toggle">Пауза</button></p>
+    <p>Схема 2D сцены:</p>
+    <img src="../assets/images/game-view.svg" alt="Схема 2D сцены">
+    <script src="../assets/js/scene.js"></script>
+  </main>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/copy-code.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Первая сцена — Unity 6</title>
+  <link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body data-root="../">
+  <aside>
+    <a class="logo" href="../index.html">Unity 6</a>
+    <input id="q" placeholder="Поиск" autocomplete="off">
+    <div id="res"></div>
+    <nav>
+      <h3>Общее</h3>
+      <a href="../index.html">Обзор</a>
+      <h3>Начало</h3>
+      <a href="index.html">Установка</a>
+      <a href="editor.html">Интерфейс редактора</a>
+      <a href="first-scene.html" class="on">Первая сцена</a>
+      <h3>Руководства</h3>
+      <a href="../guides/index.html">Руководства</a>
+      <a href="../guides/scenes.html">Сцены и объекты</a>
+      <a href="../guides/scripting.html">Скрипты</a>
+      <a href="../guides/physics.html">Физика 2D и 3D</a>
+      <h3>API</h3>
+      <a href="../api/index.html">Справочник API</a>
+      <a href="../api/transform.html">API: Transform</a>
+      <a href="../api/input.html">API: Input</a>
+      <h3>Видео</h3>
+      <a href="../videos/index.html">Видео-туториалы</a>
+      <h3>Предпросмотр</h3>
+      <a href="../preview/index.html">Предпросмотр сцены</a>
+      <h3>Общее</h3>
+      <a href="../changelog.html">Версии и поддержка</a>
+      <a href="../faq.html">FAQ</a>
+    </nav>
+  </aside>
+  <main>
+    <h1>Первая сцена</h1>
+    <p>Сделаем вращающийся куб.</p>
+    <ol><li>Создайте проект из шаблона Universal 3D.</li>
+    <li>В окне Hierarchy нажмите правой кнопкой и выберите 3D Object, затем Cube.</li>
+    <li>В окне Project создайте скрипт: Create, Scripting, MonoBehaviour Script. Назовите его <code>Spin</code>.</li>
+    <li>Перетащите скрипт на куб и вставьте код ниже.</li>
+    <li>Нажмите Play.</li>
+    </ol>
+    <pre><code>using UnityEngine;
+
+public class Spin : MonoBehaviour
+{
+    public float speed = 90f;
+
+    void Update()
+    {
+        transform.Rotate(0f, speed * Time.deltaTime, 0f);
+    }
+}</code></pre>
+    <p>Имя класса должно совпадать с именем файла. Для сборки игры откройте <code>File, Build Profiles</code> (в старых версиях Build Settings). Похожий эффект можно потрогать в <a href="../preview/">интерактивном предпросмотре</a>.</p>
+  </main>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/copy-code.js"></script>
+</body>
+</html>

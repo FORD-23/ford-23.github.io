@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+  <rect x="0" y="0" width="480" height="270" fill="#cfe8f3" stroke="#0b6e8a"/>
+  <rect x="0" y="200" width="480" height="70" fill="#7fb069" stroke="#4f7a3f"/>
+  <rect x="60" y="150" width="40" height="50" fill="#e8a33d" stroke="#9a6a1c"/>
+  <circle cx="220" cy="140" r="12" fill="#f4d03f" stroke="#9a7d0a"/>
+  <circle cx="300" cy="120" r="12" fill="#f4d03f" stroke="#9a7d0a"/>
+  <text x="10" y="24" font-family="sans-serif" font-size="15" fill="#1c2430">Game view (2D)</text>
+</svg>
